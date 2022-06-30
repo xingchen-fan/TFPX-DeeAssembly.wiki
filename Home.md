@@ -9,6 +9,8 @@ Between the modules and carbon fiber skin lies the Thermal Interface Material (T
 Materials needed are carbon fiber-foam compound, bended cooling tubes, TIM, and diamond doped epoxy. 
 
 **Fiber Foam Bonding Procedure**
+
+
 Cut carbon fiber and foam with diamond wire saw or water jet to desired shape. 
 After cutting the materials, clean them with isopropyl and kimwipes. Wear gloves from this point forward when preparing materials, and collect all materials in advance to minimize wasted time, and to ensure that the necessary quantity is available. Handle carbon foam with care!
 
