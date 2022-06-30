@@ -16,7 +16,13 @@ After cutting the materials, clean them with isopropyl and kimwipes. Wear gloves
 
 Bonding is performed using EA 9396 epoxy doped with 70% diamond powder (12-20 micron size) by mass. EA 9396 is a two part epoxy which should be mixed at a ratio of 10 to 3 by mass. The most consistent method to mix the ingredients is to measure the weight of part A, followed by part B into the same container, and then stir until fully incorporated. You will have approximately 30 minutes of time before the epoxy begins to set. Mix in the appropriate quantity of diamond powder until fully incorporated. It will initially seem difficult, but it is possible to fully mix in this quantity of diamond. When the epoxy is prepared, begin applying to the carbon fiber, which should be affixed to a flat surface. Utilize 3D printed scraper to apply the desired thickness (200, 400 micron?).
 
-When epoxy has been smoothly applied, place cleaned carbon foam gently on epoxy. Place the foam-fiber in vacuum bag, and cover fully with felt. Ensure that there is a pathway of felt connecting the foam-fiber to the vacuum nozzle.
+When epoxy has been smoothly applied, place cleaned carbon foam gently on epoxy. Place the foam-fiber in vacuum bag, and cover fully with felt. Ensure that there is a pathway of felt connecting the foam-fiber to the vacuum nozzle. Allow sample to sit in vacuum for 15 minutes to firmly press the fiber and foam together. During this time, begin heating lab oven to 50 C.
+
+Place sample in lab oven for one hour to fully cure epoxy. If one does not have a lab oven, the epoxy must be allowed to sit for 48 hours to fully cure.
+
+**Groove cutting procedure**
+
+When epoxy has fully set, take them to the machine shop to cut grooves into the carbon foam
 
 Epoxy is doped with 70% of diamond powder. Then, the carbon fiber sheet and foam block are bonded with the doped epoxy. The fiber-foam compound is cut into the Dee shape. Groves for the cooling tube are then made in the carbon foam.
 
