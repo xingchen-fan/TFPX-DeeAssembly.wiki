@@ -31,7 +31,18 @@ TIM is made of 30% Moresco, a radiation-hard grease, and 70% 20um diamond powder
 # Flower Pattern Routine
 Diamond doped epoxy is dispensed into the grooves in a pattern of flower. Certain amount of epoxy per millimeter in the groove ensures a good coverage of the cooling tube embedded. The dispense rate (g/s) is affected by the dispensing pressure, the nozzle top area, and the viscosity of the material (curing time). The curing time has been fixed to 30 min, meaning dispensing the doped epoxy 30 min after finishing the mixing process. Therefore, the amount dispensed per unit length is controlled by the dispense rate and the speed of nozzle.
 # TIM Deposition Routine 
+The deposition of TIM layers has a set of criteria that we adjust the procedure to meet:
+> Thickness control: 100-250um
 
+> Surface quality: no marks or holes
+
+> Edge quality: clean edges and no fishbones
+
+A special ribbon nozzle is designed for the purposes. It works as the diagram described.
+
+![image](https://user-images.githubusercontent.com/94870387/176935388-eff78885-3baf-4a8d-9ecd-06724d8cfb5a.png)
+
+The thickness and surface quality are controlled by the dedicated scraper, whereas the edge quality is ensured by a stencil with the cut-off of the module areas.
 # Pick-up and Place Routine
 
 # Storage
