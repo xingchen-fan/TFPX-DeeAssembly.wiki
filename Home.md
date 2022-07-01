@@ -29,7 +29,7 @@ When epoxy has fully set, take them to the machine shop to cut grooves into the 
 TIM is made of 30% Moresco, a radiation-hard grease, and 70% 20um diamond powder. TIM is centrifuged to get rid of air bubbles.
 
 # Flower Pattern Routine
-Diamond doped epoxy is dispensed into the grooves in a pattern of flower. Certain amount of epoxy per millimeter in the groove ensures a good coverage of the cooling tube embedded. The amount dispensed per unit length is affected by the dispensing pressure, the speed of nozzle, and the viscosity of the material (curing time). The curing time has been fixed to 30 min, meaning dispensing the doped epoxy 30 min after finishing the mixing process. The amount dispensed per unit length is obtained as a function of either the pressure or the speed.
+Diamond doped epoxy is dispensed into the grooves in a pattern of flower. Certain amount of epoxy per millimeter in the groove ensures a good coverage of the cooling tube embedded. The dispense rate (g/s) is affected by the dispensing pressure, the nozzle top area, and the viscosity of the material (curing time). The curing time has been fixed to 30 min, meaning dispensing the doped epoxy 30 min after finishing the mixing process. Therefore, the amount dispensed per unit length is controlled by the dispense rate and the speed of nozzle.
 # TIM Deposition Routine 
 
 # Pick-up and Place Routine
