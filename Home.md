@@ -24,12 +24,12 @@ Place sample in lab oven for one hour to fully cure epoxy. If one does not have 
 
 When epoxy has fully set, take them to the machine shop to cut grooves into the carbon foam
 
-Epoxy is doped with 70% of diamond powder. Then, the carbon fiber sheet and foam block are bonded with the doped epoxy. The fiber-foam compound is cut into the Dee shape. Groves for the cooling tube are then made in the carbon foam.
+**TIM Mixture**
 
 TIM is made of 30% Moresco, a radiation-hard grease, and 70% 20um diamond powder. TIM is centrifuged to get rid of air bubbles.
 
 # Flower Pattern Routine
-
+Diamond doped epoxy is dispensed into the grooves in a pattern of flower. Certain amount of epoxy per millimeter in the groove ensures a good coverage of the cooling tube embedded. The amount dispensed per unit length is affected by the dispensing pressure, the speed of nozzle, and the viscosity of the material (curing time). The curing time has been fixed to 30 min, meaning dispensing the doped epoxy 30 min after finishing the mixing process. The amount dispensed per unit length is obtained as a function of either the pressure or the speed.
 # TIM Deposition Routine 
 
 # Pick-up and Place Routine
