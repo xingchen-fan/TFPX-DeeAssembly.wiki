@@ -24,7 +24,7 @@ Clean all tools used immediately after use to prevent epoxy from curing and adhe
 
 **Groove cutting procedure**
 
-When epoxy has fully set, take them to the machine shop to cut grooves into the carbon foam
+When epoxy has fully set, take them to the machine shop to cut grooves into the carbon foam. Tubes have 3.05 mm diameter, so ensure that the instructions to the machine shop make this clear. 3 mm diameter grooves will not suffice.
 
 **TIM Mixture**
 
