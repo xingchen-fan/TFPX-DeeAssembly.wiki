@@ -20,6 +20,8 @@ When epoxy has been smoothly applied, place cleaned carbon foam gently on epoxy.
 
 Place sample in lab oven for one hour to fully cure epoxy. If one does not have a lab oven, the epoxy must be allowed to sit for 48 hours to fully cure.
 
+Clean all tools used immediately after use to prevent epoxy from curing and adhering to tools.
+
 **Groove cutting procedure**
 
 When epoxy has fully set, take them to the machine shop to cut grooves into the carbon foam
