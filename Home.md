@@ -36,7 +36,7 @@ To connect pipes, utilize Swagelok SS-3MO-6 fittings (which will work on 3.05 mm
 DO NOT hold the plaquette within a clamp or other system that restricts its ability to move. When the Swagelok fitting is tightened, it will grip the cooling pipe, and the resultant torque can cause the pipe to break free from the epoxy holding it in place. Attach one fitting cap (the hex nut thing) and set of ferrules (the small inserts) to each end of both cooling pipes in a plaquette. Additionally attach one fitting cap and set of ferrules to the U-shaped tubing to connect the plaquette and tube. This will complete the cooling pathway within a plaquette.
 
 -Heater clip installation
-
+Heaters are held in place with two mounts glued to the back of the plaquette connected to two sliding clips on the front of the plaquette which hold the heater in place on the TIM. Determine four points within the plaquette that do not intersect with the coolant pipes, arranged in a rectangle, with distance equal to the spacing between holes on the two back side mounts, and mark these on the plaquette.
 
 **TIM Mixture**
 
