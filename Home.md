@@ -26,6 +26,18 @@ Clean all tools used immediately after use to prevent epoxy from curing and adhe
 
 When epoxy has fully set, take them to the machine shop to cut grooves into the carbon foam. Tubes have 3.05 mm diameter, so ensure that the instructions to the machine shop make this clear. 3 mm diameter grooves will not suffice.
 
+**For Plaquettes**
+
+-Cooling tube fittings and U-shape
+When plaquette shaped material stack has been assembled, pipe fittings must be attached to allow connection of plaquette to coolant source, as well as a U-shaped portion of tubing to connect the two tubes within the plaquette. For the U-shaped tubing, utilize pipe bender to bend tubing to connect the pipes within a plaquette on one end. If necessary, use a set of shallow bends to achieve the required U-shape for a given pipe arrangement. 
+
+To connect pipes, utilize Swagelok SS-3MO-6 fittings (which will work on 3.05 mm OD pipes). To attach fittings, let plaquette sit vertically within the fitting, loose. Using two wrenches, tighten the Swagelok fitting until it takes significant pressure to move. Perhaps practice with spare pipe first to get a feel for the pressure required.
+
+DO NOT hold the plaquette within a clamp or other system that restricts its ability to move. When the Swagelok fitting is tightened, it will grip the cooling pipe, and the resultant torque can cause the pipe to break free from the epoxy holding it in place. Attach one fitting cap (the hex nut thing) and set of ferrules (the small inserts) to each end of both cooling pipes in a plaquette. Additionally attach one fitting cap and set of ferrules to the U-shaped tubing to connect the plaquette and tube. This will complete the cooling pathway within a plaquette.
+
+-Heater clip installation
+
+
 **TIM Mixture**
 
 TIM is made of 30% Moresco, a radiation-hard grease, and 70% 20um diamond powder. TIM is centrifuged to get rid of air bubbles.
