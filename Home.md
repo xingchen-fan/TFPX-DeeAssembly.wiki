@@ -73,7 +73,7 @@ The deposition of TIM layers has a set of criteria that we adjust the procedure 
 
 > Edge quality: clean edges and no fishbones
 
-A special ribbon nozzle is designed for the purposes. It works as the diagram described.
+A special ribbon nozzle is designed for the purposes. It works as described in the diagram:
 
 ![image](https://user-images.githubusercontent.com/94870387/176935388-eff78885-3baf-4a8d-9ecd-06724d8cfb5a.png)
 
