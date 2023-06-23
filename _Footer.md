@@ -1,1 +1,1 @@
-Property of Cornell CLASSE TFPX Detector Group
+Instructional materials property of Cornell CLASSE TFPX Detector Group
