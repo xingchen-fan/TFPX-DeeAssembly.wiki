@@ -17,15 +17,17 @@ Wear gloves from this point forward when preparing materials, and collect all ma
 Cut carbon fiber and foam with diamond wire saw or water jet to desired shape. 
 After cutting the materials, clean them with isopropyl alcohol and kimwipes. Handle carbon foam with care, it is quite brittle.
 
-Bonding is performed using EA 9396 epoxy doped with 70% diamond powder (12-20 micron size) by mass. EA 9396 is a two part epoxy which should be mixed at a ratio of 10 to 3 by mass. The most consistent method to mix the ingredients is to measure the weight of part A, followed by part B into the same container, and then stir until fully incorporated. You will have approximately 30 minutes of time before the epoxy begins to set. Mix in the appropriate quantity of diamond powder until fully incorporated. It will initially seem difficult, but it is possible to fully mix in this quantity of diamond. When the epoxy is prepared, begin applying to the carbon fiber, which should be affixed to a flat surface. Utilize 3D printed scraper to apply the desired thickness (200 - 400 microns?).
+**Epoxy Mixing**
 
-EPOXY MIXING
-WARNING: TAKE CARE TO NOT INHALE DIAMOND POWDER
+_WARNING: TAKE CARE TO NOT INHALE DIAMOND POWDER_
+> Bonding is performed using EA 9396 epoxy doped with 70% diamond powder (12-20 micron size) by mass. EA 9396 is a two part epoxy
 1. Prepare Diamond powder, plastic mixing beaker, scale, 30cc syringe + cap + nozzle, main plastic centrifuge holder, 3D printed centrifuge counterweight, popsicle stick, cloth under mixing area, epoxy A, epoxy B, lab wipes, isopropyl alcohol, timer, gloves, N95 Mask
 2. Measure 10 parts of epoxy A and 3 parts of epoxy B and mix them into plastic beaker with popsicle sticks. Start timer immediately - remember you have 30 minutes until epoxy begins to cure.
 3. Once mixed to full incorporation, use popsicle stick to load all epoxy into syringe. Push plunger down after epoxy until no space is left. It is ok to have bubbles as they will be eliminated later.
 4. Make sure syringe is sealed off - place into centrifuge holder and place counterweight on opposite side in centrifuge. Run centrifuge at 1500RPM for 2 minutes or until bubbles are gone from syringe. Any bubbles you think will interfere with dispension means that the syringe needs more time in the centrifuge.
 5. Load syringe into Gantry.
+
+When the epoxy is prepared, begin applying to the carbon fiber, which should be affixed to a flat surface. Utilize 3D printed scraper to apply the desired thickness (200 - 400 microns?).
 
 When epoxy has been smoothly applied, place cleaned carbon foam gently on epoxy. Place the foam-fiber in vacuum bag, and cover fully with felt or other soft porous material. Ensure that there is a pathway of felt connecting the foam-fiber to the vacuum nozzle. Allow sample to sit in vacuum for 15 minutes to firmly press the fiber and foam together. During this time, begin heating lab oven to 50 C.
 
