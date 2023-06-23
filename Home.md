@@ -23,8 +23,8 @@ _WARNING: TAKE CARE TO NOT INHALE DIAMOND POWDER_
 > Bonding is performed using EA 9396 epoxy doped with 70% diamond powder (12-20 micron size) by mass. EA 9396 is a two part epoxy
 1. Prepare Diamond powder, plastic mixing beaker, scale, 30cc syringe + cap + nozzle, main plastic centrifuge holder, 3D printed centrifuge counterweight, popsicle stick, cloth under mixing area, epoxy A, epoxy B, lab wipes, isopropyl alcohol, timer, gloves, N95 Mask
 2. Measure 10 parts of epoxy A and 3 parts of epoxy B and mix them into plastic beaker with popsicle sticks. Start timer immediately - remember you have 30 minutes until epoxy begins to cure.
-3. Once mixed to full incorporation, use popsicle stick to load all epoxy into syringe. Push plunger down after epoxy until no space is left. It is ok to have bubbles as they will be eliminated later.
-4. Make sure syringe is sealed off - place into centrifuge holder and place counterweight on opposite side in centrifuge. Run centrifuge at 1500RPM for 2 minutes or until bubbles are gone from syringe. Any bubbles you think will interfere with dispension means that the syringe needs more time in the centrifuge.
+3. Once mixed to full incorporation, use popsicle stick to load all epoxy into syringe. Push plunger down after epoxy until no space is left. It is ok to have small bubbles as they will be eliminated later.
+4. Make sure syringe is sealed off - place into centrifuge holder and place counterweight on opposite side in centrifuge. IMPORTANT: Counterweight must be the correct weight so that the centrifuge does not wobble. This weight will be determined by the time you are making the Dee. The weight at the bottom of the counterweight should be (_INSERT WEIGHT HERE_) Run centrifuge at 1000RPM for 2 minutes or until bubbles are gone from syringe. Any bubbles you think will interfere with dispension means that the syringe needs more time in the centrifuge.
 5. Load syringe into Gantry.
 
 When the epoxy is prepared, begin applying to the carbon fiber, which should be affixed to a flat surface. Utilize 3D printed scraper to apply the desired thickness (200 - 400 microns?).
