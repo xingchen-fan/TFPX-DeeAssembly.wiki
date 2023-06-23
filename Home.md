@@ -19,7 +19,7 @@ After cutting the materials, clean them with isopropyl alcohol and kimwipes. Han
 
 **Epoxy Mixing**
 
-_WARNING: TAKE CARE TO NOT INHALE DIAMOND POWDER_
+_WARNING: TAKE PRECAUTIONS TO NOT INHALE DIAMOND POWDER_
 > Bonding is performed using EA 9396 epoxy doped with 70% diamond powder (12-20 micron size) by mass. EA 9396 is a two part epoxy
 1. Prepare Diamond powder, plastic mixing beaker, scale, 30cc syringe + cap + nozzle, main plastic centrifuge holder, 3D printed centrifuge counterweight, popsicle stick, cloth under mixing area, epoxy A, epoxy B, lab wipes, isopropyl alcohol, timer, gloves, N95 Mask
 2. Measure 10 parts of epoxy A and 3 parts of epoxy B and mix them into plastic beaker with popsicle sticks. Start timer immediately - remember you have 30 minutes until epoxy begins to cure.
