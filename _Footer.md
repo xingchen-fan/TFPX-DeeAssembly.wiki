@@ -1,1 +1,1 @@
-Instructional materials property of Cornell CLASSE TFPX Detector Group
+`Instructional materials listed here are property of Cornell CLASSE TFPX Detector Group`
