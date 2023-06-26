@@ -5,7 +5,7 @@ This is a documentation for the assembly of TFPX inner tracker Dee structures. T
 
 Between the modules and carbon fiber skin lies the Thermal Interface Material (TIM) which is not shown in the diagram. The TPG core is carbon foam. The pattern of the cooling tube has been changed to optimize the thermal performance.
 
-There are modules on BOTH sides of the Dee. Both the TIM application and Pick-and-Place of the modules needs to be done TWICE, once for each side.
+There are modules on BOTH sides of the Dee. Both the TIM application and Pick-and-Place of the modules needs to be done **TWICE**, once for each side.
 
 # Material Preparation
 Materials needed are carbon fiber-foam compound, bent cooling tubes, TIM, and diamond doped epoxy. 
@@ -37,7 +37,7 @@ Clean all tools used immediately after use to prevent epoxy from curing and adhe
 
 **Groove cutting procedure**
 
-When epoxy has fully set, take them to the machine shop to cut grooves into the carbon foam. Tubes have 3.05 mm diameter, so ensure that the instructions to the machine shop make this clear. 3 mm diameter grooves will not suffice.
+When epoxy has fully set, take them to the machine shop to cut grooves into the carbon foam. Tubes have _3.05 mm _diameter, so ensure that the instructions to the machine shop make this clear. 3 mm diameter grooves will not suffice.
 
 **For Plaquettes**
 
