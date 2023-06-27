@@ -1,2 +1,2 @@
-`Property of Cornell CLASSE TFPX Detector Group`
+Cornell CLASSE TFPX Detector Group`
 
